@@ -1,0 +1,102 @@
+$ next dev --turbopack
+   ▲ Next.js 15.5.6 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://169.254.0.21:3000
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 1779ms
+ ○ Compiling / ...
+ ✓ Compiled / in 6.6s
+ GET / 200 in 7424ms
+ GET / 200 in 229ms
+ ⚠ Cross origin request detected from chubby-apples-listen.lindy.site to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 510ms
+ GET /favicon.ico?favicon.bf3c9292.ico 200 in 860ms
+ ○ Compiling /api/generate ...
+ ✓ Compiled /api/generate in 1721ms
+ POST /api/generate 200 in 2205ms
+ ✓ Compiled in 162ms
+ ⨯ ./components/BarcodeGenerator.tsx:174:27
+Parsing ecmascript source code failed
+[0m [90m 172 |[39m           [33m<[39m[33mdiv[39m className[33m=[39m[32m"mt-6 flex justify-center"[39m[33m>[39m
+ [90m 173 |[39m             [33m<[39m[33mButton[39m onClick[33m=[39m{generateBarcode} disabled[33m=[39m{loading} className[33m=[39m[32m"w-full md:w-1/3"[39m[33m>[39m
+[31m[1m>[22m[39m[90m 174 |[39m               {loading [33m?[39m [37m[41m[1m\[22m[49m[39m[32m"Generating...\" : \"Create Barcode\"}[39m
+ [90m     |[39m                           [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 175 |[39m             [33m<[39m[33m/[39m[33mButton[39m[33m>[39m
+ [90m 176 |[39m           [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+ [90m 177 |[39m         [33m<[39m[33m/[39m[33mCardContent[39m[33m>[39m[0m
+
+Unterminated string constant
+
+Import trace:
+  Server Component:
+    ./components/BarcodeGenerator.tsx
+    ./app/page.tsx
+
+
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 2.3s
+ GET / 500 in 2730ms
+ GET /favicon.ico 500 in 92ms
+ ✓ Compiled in 178ms
+ ✓ Compiled / in 34ms
+ GET / 200 in 358ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET / 200 in 237ms
+ GET / 200 in 105ms
+ GET /favicon.ico?favicon.bf3c9292.ico 200 in 271ms
+ ✓ Compiled in 345ms
+ POST /api/generate 200 in 623ms
+ ✓ Compiled in 384ms
+ GET / 200 in 670ms
+ GET /favicon.ico?favicon.bf3c9292.ico 200 in 292ms
+ GET / 200 in 312ms
+ GET /favicon.ico?favicon.bf3c9292.ico 200 in 277ms
+ ✓ Compiled in 228ms
+ GET / 200 in 621ms
+ ✓ Compiled in 187ms
+ GET / 200 in 494ms
+ ✓ Compiled in 225ms
+ GET / 200 in 544ms
+ ✓ Compiled in 211ms
+ POST /api/generate 200 in 442ms
+ GET / 200 in 895ms
+ GET /favicon.ico?favicon.bf3c9292.ico 200 in 300ms
+ ✓ Compiled in 266ms
+ GET / 200 in 534ms
+ POST /api/generate 200 in 357ms
+ POST /api/generate 200 in 313ms
+ POST /api/generate 200 in 571ms
+ POST /api/generate 200 in 498ms
+ POST /api/generate 200 in 316ms
+ POST /api/generate 200 in 532ms
+ GET / 200 in 1768ms
+ POST /api/generate 200 in 779ms
+ GET / 200 in 3245ms
+ POST /api/generate 200 in 761ms
+ GET / 200 in 618ms
+ ✓ Compiled in 521ms
+ GET / 200 in 1282ms
+ GET /favicon.ico?favicon.bf3c9292.ico 200 in 284ms
+ GET /favicon.ico?favicon.bf3c9292.ico 200 in 269ms
+ POST /api/generate 200 in 1198ms
+ POST /api/generate 200 in 384ms
+ POST /api/generate 200 in 613ms
+ POST /api/generate 200 in 370ms
+ POST /api/generate 200 in 321ms
+ POST /api/generate 200 in 339ms
+ POST /api/generate 200 in 712ms
+ POST /api/generate 200 in 353ms
+ POST /api/generate 200 in 2157ms
+ POST /api/generate 200 in 1879ms
+ POST /api/generate 200 in 517ms
+ POST /api/generate 200 in 328ms
+ POST /api/generate 200 in 694ms
+ POST /api/generate 200 in 352ms
